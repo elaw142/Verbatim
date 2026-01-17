@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project>
+    <BuildSettings>
+        <Key>IPHONEOS_DEPLOYMENT_TARGET</Key>
+        <String>16.0</String>
+        <Key>SWIFT_VERSION</Key>
+        <String>5.9</String>
+    </BuildSettings>
+</Project>

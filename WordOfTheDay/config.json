@@ -1,0 +1,18 @@
+{
+  "settings": {
+    "version": "1.0",
+    "iphoneosDeploymentTarget": "16.0",
+    "swiftLanguageVersion": "5.9",
+    "appGroupIdentifier": "group.com.wordoftheday.app"
+  },
+  "widgets": {
+    "supportedFamilies": ["systemSmall", "systemMedium", "lock"],
+    "updateInterval": 86400,
+    "cacheUpdateInterval": 3600
+  },
+  "api": {
+    "provider": "merriam-webster",
+    "notes": "Get API key from https://www.dictionaryapi.com/",
+    "alternatives": ["oxford-dictionary", "random-word-api", "dictionary-api"]
+  }
+}

@@ -1,0 +1,29 @@
+# Secrets and API keys
+Secrets.plist
+.env
+.env.local
+
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.swiftpm/xcode/package.xcworkspace/xcuserdata/
+*.playground
+xcUserData/
+DerivedData/
+.DS_Store
+
+# Build
+build/
+.build/
+
+# IDE
+.vscode/
+*.swiftpm
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Environment
+.env
+.env.*.local

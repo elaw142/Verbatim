@@ -1,0 +1,14 @@
+{
+  "archiveVersion" : 1,
+  "classes" : {
+  },
+  "objectVersion" : 60,
+  "objects" : {
+    "main" : {
+      "id" : "main",
+      "name" : "WordOfTheDay",
+      "version" : "1.0"
+    }
+  },
+  "rootObject" : "main"
+}
